@@ -1,6 +1,6 @@
 # MemeVerse
 
-A React Native mobile app for browsing memes, writing captions, reacting to captions, and sharing them with other users. Built with Expo and a local SQLite database — no backend required.
+A React Native mobile app for browsing memes, writing captions, reacting to captions, and sharing them with other users. Built with Expo and a local SQLite database, no backend required.
 
 ## Features
 
@@ -83,6 +83,6 @@ meme-verse/
 
 ## Notes
 
-- All data is stored locally on the device using SQLite — there is no server or cloud sync.
+- All data is stored locally on the device using SQLite. There is no server or cloud sync.
 - Passwords are stored in plain text (development only). Do not use real passwords.
 - The app is locked to portrait orientation.
